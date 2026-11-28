@@ -182,6 +182,7 @@
       <div class="pos">
         <a href="#holdings"><b>SPOT</b><span>Spotter</span><i>● LIVE</i></a>
         <a href="#holdings"><b>MSQL</b><span>market-sql</span><i>● LIVE</i></a>
+        <a href="#holdings"><b>FNTE</b><span>Footnote</span><i>● LIVE</i></a>
         <a href="#holdings"><b>MCRO</b><span>MacroPulse AI</span><i>● LIVE</i></a>
         <a href="#holdings"><b>TSPX</b><span>Trump vs. S&amp;P 500</span><i>● LIVE</i></a>
       </div>
@@ -237,6 +238,28 @@
           <div class="links">
             <a href="https://market-sql.vercel.app">market-sql.vercel.app ↗</a>
             <a href="https://github.com/vtalla-hq/market-sql">source ↗</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="row reveal">
+        <summary>
+          <span class="tick">FNTE</span>
+          <span class="pname">Footnote<span>Ask SEC filings questions, with every answer cited</span></span>
+          <span class="badge live">● LIVE</span>
+          <span class="stack">Python · pgvector · Next.js</span>
+          <span class="plus">+</span>
+        </summary>
+        <div class="detail">
+          <ul>
+            <li>Retrieval-augmented Q&amp;A over 84 SEC filings: every claim must cite the filing page it came from, or the model refuses instead of guessing.</li>
+            <li>Built the evaluation first: measured on FinanceBench's 150 questions with bootstrap confidence intervals. A reranker lifted recall@10 to 0.60; keyword hybrid search made it worse.</li>
+            <li>A GitHub Actions gate re-runs the retrieval eval on every pull request and fails if recall@10 or MRR drops by more than 1 point.</li>
+          </ul>
+          <div class="links">
+            <div class="metric">150<small>QUESTIONS · EVALUATED</small></div>
+            <a href="https://footnote-rosy.vercel.app">footnote-rosy.vercel.app ↗</a>
+            <a href="https://github.com/vtalla-hq/footnote">source ↗</a>
           </div>
         </div>
       </details>
